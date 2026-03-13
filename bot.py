@@ -184,7 +184,7 @@ def filter_events(events):
         for event in filtered:
             print(f"[ID: {event['id']}] {event['date']} {event['time']} - {event['title']} ({event['category']})")
 
-# --- КРОК 11: Видалення події (ВИМОГА 10) ---
+# Видалення події
 def delete_event(events):
     print("\n--- Видалення події ---")
     if not events:
@@ -208,7 +208,7 @@ def delete_event(events):
             
     print(f"Подію з ID {event_id} не знайдено.")
 
-# --- КРОК 12: Редагування події (ВИМОГА 9) ---
+#Редагування події
 def edit_event(events):
     print("\n--- Редагування події ---")
     if not events:
@@ -316,4 +316,5 @@ def main():
             print("Невідома команда. Введіть 'допомога' для списку доступних команд.")
 
 if __name__ == "__main__":
+
     main()
